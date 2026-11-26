@@ -1,0 +1,4 @@
+# make.fun entry scratch — never committed
+/output/
+node_modules/
+*.log
